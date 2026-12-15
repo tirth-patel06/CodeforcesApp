@@ -13,7 +13,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # This repository uses Git's SHA-256 object format (64-character commit IDs).
+      # checkout v7 detects that; the env var is a safety net for older runners.
+      - uses: actions/checkout@v7
+        env:
+          GIT_DEFAULT_HASH: sha256
 
       - uses: actions/setup-java@v4
         with:

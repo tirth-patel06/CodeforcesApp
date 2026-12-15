@@ -13,6 +13,9 @@ Builds are numbered automatically by GitHub Actions (Release "Build N").
 - Optional private signing key through GitHub Secrets.
 - Credits section crediting Codeforces and its public API.
 
+### Fixed
+- CI checkout now works with this SHA-256 repository (actions/checkout v7).
+
 ### Changed
 - Releases are published only from the `main` branch. Pull requests build but do not release.
 
