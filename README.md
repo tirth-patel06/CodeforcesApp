@@ -7,13 +7,13 @@ Your contests, rating, streak and weak topics, one glance away.
 
 <sub>Powered by the Codeforces public website and API. Full credit to Codeforces. [Credits](#credits-and-data-source)</sub>
 
-[![Build](https://github.com/tirth-patel06/codeforces-app/actions/workflows/build.yml/badge.svg)](https://github.com/tirth-patel06/codeforces-app/actions/workflows/build.yml)
-[![Latest release](https://img.shields.io/github/v/release/tirth-patel06/codeforces-app?label=release)](https://github.com/tirth-patel06/codeforces-app/releases/latest)
+[![Build](https://github.com/tirth-patel06/CodeforcesApp/actions/workflows/build.yml/badge.svg)](https://github.com/tirth-patel06/CodeforcesApp/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/tirth-patel06/CodeforcesApp?label=release)](https://github.com/tirth-patel06/CodeforcesApp/releases/latest)
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange)](LICENSE)
 [![Platform](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)](#requirements)
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.9-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 
-[Download](https://github.com/tirth-patel06/codeforces-app/releases/latest) ·
+[Download](https://github.com/tirth-patel06/CodeforcesApp/releases/latest) ·
 [Widgets](#widgets) ·
 [Build from source](#build-from-source) ·
 [Contributing](CONTRIBUTING.md) ·
@@ -97,7 +97,7 @@ handle show **"Login first"** until you log in once inside the app.
 
 ### Steps
 
-1. Open the [latest release](https://github.com/tirth-patel06/codeforces-app/releases/latest)
+1. Open the [latest release](https://github.com/tirth-patel06/CodeforcesApp/releases/latest)
    on your phone and download **`Codeforces.apk`**.
 2. Open the file. If Android asks, allow **Install unknown apps** for your browser or file manager.
 3. Open the app and **log in to Codeforces** once. The profile widgets use this to know who you are.
@@ -130,8 +130,8 @@ You do **not** need Android Studio. Pick whichever option suits you.
 Requirements: Android Studio (Koala or newer) or JDK 17 plus the Android SDK 34.
 
 ```bash
-git clone https://github.com/tirth-patel06/codeforces-app.git
-cd codeforces-app
+git clone https://github.com/tirth-patel06/CodeforcesApp.git
+cd CodeforcesApp
 gradle assembleDebug           # or press Run in Android Studio
 # APK: app/build/outputs/apk/debug/app-debug.apk
 ```
@@ -142,7 +142,7 @@ Android Studio can also open the project directly.
 Local builds work without extra properties; the update checker stays off until `githubRepo` is provided:
 
 ```bash
-gradle assembleDebug -PbuildNumber=1 -PgithubRepo=tirth-patel06/codeforces-app
+gradle assembleDebug -PbuildNumber=1 -PgithubRepo=tirth-patel06/CodeforcesApp
 ```
 
 ### Signing key
@@ -238,7 +238,7 @@ Licensed under the **[PolyForm Noncommercial License 1.0.0](LICENSE)**.
 
 **Attribution is part of the license.** Every copy or fork must keep [`LICENSE`](LICENSE) and
 [`NOTICE`](NOTICE), including the `Required Notice:` line that links to this repository.
-Forks should also say "Based on https://github.com/tirth-patel06/codeforces-app" in their README.
+Forks should also say "Based on https://github.com/tirth-patel06/CodeforcesApp" in their README.
 
 **Commercial use?** Ask first: open an issue or write to 2006tirthpatel@gmail.com. Details are in
 [LICENSING.md](LICENSING.md).
