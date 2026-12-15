@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">CodeforcesApp</string>
+    <string name="widget_desc">Next Codeforces contest and quick links</string>
+    <string name="widget_label_contest">Codeforces: Next contest</string>
+    <string name="widget_desc_profile">Your Codeforces rating, rank and quick links</string>
+    <string name="widget_label_profile">Codeforces: My profile</string>
+    <string name="widget_label_rating">Codeforces: Rating graph</string>
+    <string name="widget_desc_rating">Current rating, last contest change and rating graph</string>
+    <string name="widget_label_stats">Codeforces: Stats row</string>
+    <string name="widget_desc_stats">Solved, contests, accepted %, streak and last 30 days in one row</string>
+    <string name="widget_label_streak">Codeforces: Streak</string>
+    <string name="widget_desc_streak">Your daily solving streak and problems solved in 30 days</string>
+    <string name="widget_label_difficulty">Codeforces: Difficulty</string>
+    <string name="widget_desc_difficulty">How many problems you solved at each difficulty level</string>
+    <string name="widget_label_activity">Codeforces: Activity heatmap</string>
+    <string name="widget_desc_activity">12-week solving heatmap with active days and best day</string>
+    <string name="widget_label_toptags">Codeforces: Top tags</string>
+    <string name="widget_desc_toptags">The five tags you solved the most</string>
+    <string name="widget_label_weaktags">Codeforces: Weak tags</string>
+    <string name="widget_desc_weaktags">Tags with the lowest solve rate. Tap to practise the weakest one</string>
+</resources>

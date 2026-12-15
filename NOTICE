@@ -1,0 +1,30 @@
+CodeforcesApp: Android app and home-screen widgets powered by the Codeforces API
+
+Required Notice: Copyright (c) 2026 Patel Tirth Rakeshkumar (https://github.com/tirth-patel06/codeforces-app)
+
+This software is licensed under the PolyForm Noncommercial License 1.0.0
+(see the LICENSE file, or https://polyformproject.org/licenses/noncommercial/1.0.0).
+
+It is free for personal use and every other noncommercial purpose.
+Selling it, or using it in a paid, ad-supported or otherwise commercial
+product or service, needs separate written permission from the copyright
+holder. See LICENSING.md.
+
+IF YOU REDISTRIBUTE THIS SOFTWARE OR A MODIFIED VERSION (A FORK)
+You must keep, unchanged and with every copy:
+  1. the LICENSE file (or the license URL above),
+  2. this NOTICE file, including the "Required Notice:" line above,
+so that the link to the original repository travels with the code.
+You may add your own "Required Notice:" line for your changes below it.
+
+THIRD-PARTY COMPONENTS
+This project uses Kotlin and AndroidX libraries (AppCompat, Core KTX,
+SwipeRefreshLayout, WorkManager), which are licensed under the Apache
+License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+CREDITS AND TRADEMARKS
+Credit and thanks to Codeforces (https://codeforces.com) for the platform and its
+public API, which this project uses to show your own data.
+"Codeforces" is a trademark of its respective owner. This project is an
+independent, community-made app. It is not affiliated with, endorsed
+by, or sponsored by Codeforces or its owners.

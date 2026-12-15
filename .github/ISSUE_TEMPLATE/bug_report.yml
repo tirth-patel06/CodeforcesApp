@@ -1,0 +1,54 @@
+name: Bug report
+description: Something is broken or not working as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to improve the app! Please fill in as much as you can.
+        **Never post passwords or cookies.**
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the app
+        2. Add the "Rating graph" widget
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - App (WebView)
+        - Widget - Next contest
+        - Widget - My profile
+        - Widget - Analysis cards
+        - In-app update
+        - Build / GitHub Actions
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: App build number
+      description: "Shown in the update popup, or in the release name (Build N)."
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version
+      placeholder: "Pixel 8, Android 15"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or logs
