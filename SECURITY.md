@@ -11,7 +11,7 @@ Only the **latest release** receives fixes. Please update before reporting.
 Report privately using one of these:
 
 1. GitHub: **Security → Report a vulnerability**
-   (https://github.com/tirth-patel06/codeforces-app/security/advisories/new)
+   (https://github.com/tirth-patel06/CodeforcesApp/security/advisories/new)
 2. Email: **2006tirthpatel@gmail.com** with the subject "Security: CodeforcesApp"
 
 Please include what you found, how to reproduce it, and the app build number.

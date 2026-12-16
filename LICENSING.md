@@ -39,7 +39,7 @@ the link to the original repository follow the code into every fork.
 
 If you redistribute or fork the project you must keep `LICENSE` and `NOTICE`
 (including the `Required Notice:` line that links to this repository).
-We also kindly ask forks to say "Based on https://github.com/tirth-patel06/codeforces-app"
+We also kindly ask forks to say "Based on https://github.com/tirth-patel06/CodeforcesApp"
 near the top of their README. This helps users find the original project.
 
 ## Contributions

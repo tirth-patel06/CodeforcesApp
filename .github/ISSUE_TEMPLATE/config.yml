@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Commercial license request
-    url: https://github.com/tirth-patel06/codeforces-app/blob/main/LICENSING.md
+    url: https://github.com/tirth-patel06/CodeforcesApp/blob/main/LICENSING.md
     about: Want to use this project commercially? Read LICENSING.md and ask first.
   - name: Security problem
-    url: https://github.com/tirth-patel06/codeforces-app/security/advisories/new
+    url: https://github.com/tirth-patel06/CodeforcesApp/security/advisories/new
     about: Please report vulnerabilities privately, not in a public issue.
